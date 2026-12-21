@@ -1,4 +1,9 @@
-# 🎓 Placement Drive Clash Resolver
+﻿# 🎓 Placement Drive Clash Resolver
+
+[![CI](https://github.com/Shashankcodelover/Placement-Clash-Resolver/actions/workflows/ci.yml/badge.svg)](https://github.com/Shashankcodelover/Placement-Clash-Resolver/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Shashankcodelover/Placement-Clash-Resolver)](https://github.com/Shashankcodelover/Placement-Clash-Resolver/releases)
+
 
 [![Automated Tests](https://img.shields.io/badge/Tests-52%2F52%20Passing-brightgreen?style=for-the-badge&logo=jest)](backend/)
 [![Suites](https://img.shields.io/badge/Suites-21%20Passed-blue?style=for-the-badge&logo=node.js)](backend/)
@@ -108,3 +113,4 @@ Open `http://localhost:3000` in your browser.
 ![Verified Readiness Audit](docs/placement_readiness_verified.png)
 
 For additional screenshots and persona walkthroughs, see [Showcase Documentation](docs/showcase/README.md).
+
